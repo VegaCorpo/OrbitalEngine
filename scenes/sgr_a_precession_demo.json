@@ -1,0 +1,70 @@
+{
+  "entities": [
+    {
+      "name": "sgrAStarEntity",
+      "components": {
+        "Name": {
+          "value": "Sgr A*"
+        },
+        "Mass": {
+          "mantissa": 8.474788,
+          "exponent": 36
+        },
+        "Acceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Position": {
+          "x": -181440.819,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Velocity": {
+          "x": 0.0,
+          "y": 0.003183754,
+          "z": 0.0
+        },
+        "Radius": {
+          "value": 12587026.965
+        },
+        "Texture": {
+          "path": "default.png"
+        }
+      }
+    },
+    {
+      "name": "starEntity",
+      "components": {
+        "Name": {
+          "value": "S-demo"
+        },
+        "Mass": {
+          "mantissa": 2.704931,
+          "exponent": 31
+        },
+        "Acceleration": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Position": {
+          "x": 56847009425.181,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "Velocity": {
+          "x": 0.0,
+          "y": -997.498127221,
+          "z": 0.0
+        },
+        "Radius": {
+          "value": 3847000.0
+        },
+        "Texture": {
+          "path": "sun.jpg"
+        }
+      }
+    }
+  ]
+}

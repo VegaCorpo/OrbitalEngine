@@ -23,6 +23,7 @@ _build type extra='':
     cp {{ OUTDIR }}/compile_commands.json .
     cp {{ OUTDIR }}/Core/orbital-engine .
     cp {{ OUTDIR }}/Physics/liborbital_physics.* plugins/Physics
+    cp {{ OUTDIR }}/PhysicsRelativity/liborbital_* plugins/Physics
     cp {{ OUTDIR }}/Renderer/liborbital_render.* plugins/Renderer
     cp {{ OUTDIR }}/Loader/liborbital_loader.* plugins/Loader
     cp {{ OUTDIR }}/UI/liborbital_ui.* plugins/UI
