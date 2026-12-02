@@ -6,8 +6,8 @@
         "Name": { "value": "Sun" },
         "Mass": { "mantissa": 1.989, "exponent": 30 },
         "Acceleration": { "x": 0.0, "y": 0.0, "z": 0.0 },
-        "Position": { "x": 0.0, "y": 0.0, "z": 0.0 },
-        "Velocity": { "x": 0.0, "y": 0.0, "z": 0.0 },
+        "Position": { "x": 80.532, "y": -439.643, "z": 0.000 },
+        "Velocity": { "x": 0.000090518, "y": 0.000016649, "z": 0.000000000 },
         "Radius": { "value": 696342.000 },
         "Texture": { "path": "sun.jpg" }
       }
@@ -18,8 +18,8 @@
         "Name": { "value": "Earth" },
         "Mass": { "mantissa": 5.97, "exponent": 24 },
         "Acceleration": { "x": 0.0, "y": 0.0, "z": 0.0 },
-        "Position": { "x": 149597870.0, "y": 0.0, "z": 0.0 },
-        "Velocity": { "x": 0.0, "y": 29.78, "z": 0.0 },
+        "Position": { "x": -26500791.671, "y": 144696068.665, "z": -471.411 },
+        "Velocity": { "x": -29.798580728, "y": -5.470465111, "z": 0.000101851 },
         "Radius": { "value": 6378.137 },
         "Texture": { "path": "earth.jpg" }
       }
@@ -30,8 +30,8 @@
         "Name": { "value": "Moon" },
         "Mass": { "mantissa": 7.35, "exponent": 22 },
         "Acceleration": { "x": 0.0, "y": 0.0, "z": 0.0 },
-        "Position": { "x": 149213470.0, "y": 0.0, "z": 0.0 },
-        "Velocity": { "x": 0.0, "y": 30.80, "z": 0.0 },
+        "Position": { "x": -26794284.708, "y": 144426302.694, "z": 35111.016 },
+        "Velocity": { "x": -29.161256699, "y": -6.219503159, "z": -0.008152434 },
         "Radius": { "value": 1737.400 },
         "Texture": { "path": "moon.jpg" }
       }
